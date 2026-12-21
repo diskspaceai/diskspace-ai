@@ -2,6 +2,12 @@
 
 DiskSpace AI se actualiza sola. También en [diskspaceai.com/es/novedades](https://diskspaceai.com/es/novedades).
 
+## 1.0.29
+
+- La beta se alarga un mes: Pro sigue siendo gratis hasta el 31 de enero de 2027. La app te avisará durante enero de cuántos días quedan.
+- Las licencias pasan a nuestro propio servidor. Al activar Pro solo se envían tu clave y el nombre de tu Mac.
+- Si una clave ya está en 3 Macs, ahora la app te dice en cuáles. Y si la pierdes, «¿La has perdido?» te lleva a la página para pedirla otra vez con tu correo.
+
 ## 1.0.28
 
 - Nuevo botón «Aplicaciones» (⇧⌘U): todas tus apps ordenadas por lo que ocupan, contando sus datos, con cuándo las usaste por última vez y, si quieres, qué es cada una y qué pierdes al quitarla, explicado por la IA de tu Mac.
