@@ -3,14 +3,14 @@
 <p align="center"><b>Free up space on your Mac without fear.</b><br>
 It tells you what every folder is and only selects what recreates itself. Your files are kept for 7 days, in case you change your mind.</p>
 <p align="center">
-  <a href="https://diskspaceai.com/download"><img alt="Version 1.0.29" src="https://img.shields.io/badge/version-1.0.29-0b8a5c"></a>
+  <a href="https://diskspaceai.com/download"><img alt="Version 1.0.30" src="https://img.shields.io/badge/version-1.0.30-0b8a5c"></a>
   <img alt="macOS 15+" src="https://img.shields.io/badge/macOS-15%2B-1d1d1f?logo=apple">
   <img alt="Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-48484a">
-  <a href="https://diskspaceai.com/beta"><img alt="Free beta" src="https://img.shields.io/badge/beta-free%20until%20Dec%2031-1baf7a"></a>
+  <a href="https://diskspaceai.com/beta"><img alt="Pro free" src="https://img.shields.io/badge/Pro-free%20until%20Jan%2031-1baf7a"></a>
 </p>
 <p align="center">
   <a href="https://diskspaceai.com/"><b>Website</b></a> ·
-  <a href="https://diskspaceai.com/beta"><b>Download the beta</b></a> ·
+  <a href="https://diskspaceai.com/beta"><b>Download free</b></a> ·
   <a href="https://diskspaceai.com/#demo">Interactive demo</a> ·
   <a href="folders/README.md">Folder catalog</a> ·
   <a href="mcp/README.md">For AI agents (MCP)</a> ·
@@ -55,7 +55,7 @@ The catalog the app uses, open to everyone: what each folder is, which tool recr
 The app isn't open source, so here's what you can check for yourself:
 
 - **Signed and notarized by Apple.** It opens without security warnings; if anyone tampered with it, macOS wouldn't let it open.
-- **Scanned on VirusTotal.** [The report for the exact file you download](https://www.virustotal.com/gui/file/a25602a98b4d30b58803d9e281fac8b31e46668140750f4808cc3c461d35b2d2).
+- **Scanned on VirusTotal.** [The report for the exact file you download](https://www.virustotal.com/gui/file/c469a08e82fd8532e313653783829af590669c04c127e051417e6fec17d01890).
 - **Nothing leaves your Mac.** No account, no analytics, no tracking. Folders it doesn't know are explained by Apple's AI on the Mac itself.
 - **The rules are public.** This catalog is exactly what the app considers safe to delete, and how it deletes it.
 - **It never deletes your stuff outright.** Only what recreates itself is deleted right away; your files are set aside for 7 days and can be restored.
@@ -63,7 +63,7 @@ The app isn't open source, so here's what you can check for yourself:
 
 ## Download
 
-[DiskSpace AI 1.0.29 for Mac](https://diskspaceai.com/download) · macOS 15 or later · Apple silicon and Intel. During the beta, Pro is free until January 31, 2027. Install steps on [the beta page](https://diskspaceai.com/beta).
+[DiskSpace AI 1.0.30 for Mac](https://diskspaceai.com/download) · macOS 15 or later · Apple silicon and Intel. Launch offer: Pro is free until January 31, 2027. Install steps on [the download page](https://diskspaceai.com/beta).
 
 Signed and notarized by Apple. Also with Homebrew:
 

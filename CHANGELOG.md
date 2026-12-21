@@ -2,6 +2,11 @@
 
 DiskSpace AI updates itself. Also at [diskspaceai.com/whats-new](https://diskspaceai.com/whats-new).
 
+## 1.0.30
+
+- DiskSpace AI is no longer a beta. Pro stays free until January 31, 2027 as a launch offer, and during January the app will tell you how many days are left.
+- You can now buy Pro on the website: €14.99, one-time payment, on up to 3 Macs. You get your key right away and by email.
+
 ## 1.0.29
 
 - The beta is one month longer: Pro stays free until January 31, 2027. During January, the app will tell you how many days are left.

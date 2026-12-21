@@ -63,7 +63,7 @@ codex mcp add diskspace-ai -- "/Applications/DiskSpace AI.app/Contents/MacOS/dis
 - **Nunca limpia sin tu permiso**: `clean` exige confirmación explícita y el servidor le indica al agente que te enseñe el plan antes.
 - **Lo tuyo se aparta 7 días**: solo se borra al momento lo que se regenera solo; lo demás se puede deshacer.
 - **Las mismas reglas que la app**: tus carpetas protegidas en Ajustes no se tocan, ni lo de apps abiertas.
-- **Analizar es gratis; limpiar es Pro** (gratis durante la beta).
+- **Analizar es gratis; limpiar es Pro** (Pro gratis hasta el 31 de enero).
 
 ## Privacidad
 
