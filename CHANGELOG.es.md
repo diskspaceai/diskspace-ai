@@ -2,6 +2,11 @@
 
 DiskSpace AI se actualiza sola. También en [diskspaceai.com/es/novedades](https://diskspaceai.com/es/novedades).
 
+## 1.1.3
+
+- Marca o desmarca un grupo entero de la lista con «Todo», en su cabecera. Si has buscado algo, solo marca lo encontrado.
+- Antes de limpiar, un aviso te dice cuántas cosas no se pueden deshacer y cuánto ocupan, y puedes quitarlas de golpe.
+
 ## 1.1.2
 
 - Junto al logo ves si tienes Pro o la versión gratis. Púlsalo para ver tu licencia o activarla.

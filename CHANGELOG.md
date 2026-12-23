@@ -2,6 +2,11 @@
 
 DiskSpace AI updates itself. Also at [diskspaceai.com/whats-new](https://diskspaceai.com/whats-new).
 
+## 1.1.3
+
+- Select or deselect a whole group in the list with “All”, in its header. If you've searched for something, it only selects what was found.
+- Before cleaning, a notice tells you how many items can't be undone and how much space they take, and you can leave them all out at once.
+
 ## 1.1.2
 
 - Next to the logo, you can see whether you have Pro or the free version. Click it to see your license or activate one.

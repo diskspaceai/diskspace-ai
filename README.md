@@ -3,7 +3,7 @@
 <p align="center"><b>Free up space on your Mac without fear.</b><br>
 It tells you what every folder is and only selects what recreates itself. Your files are kept for 7 days, in case you change your mind.</p>
 <p align="center">
-  <a href="https://diskspaceai.com/download"><img alt="Version 1.1.2" src="https://img.shields.io/badge/version-1.1.2-0b8a5c"></a>
+  <a href="https://diskspaceai.com/download"><img alt="Version 1.1.3" src="https://img.shields.io/badge/version-1.1.3-0b8a5c"></a>
   <img alt="macOS 15+" src="https://img.shields.io/badge/macOS-15%2B-1d1d1f?logo=apple">
   <img alt="Apple silicon and Intel" src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-48484a">
   <a href="https://diskspaceai.com/beta"><img alt="Pro free" src="https://img.shields.io/badge/Pro-free%20until%20Jan%2031-1baf7a"></a>
@@ -55,7 +55,7 @@ The catalog the app uses, open to everyone: what each folder is, which tool recr
 The app isn't open source, so here's what you can check for yourself:
 
 - **Signed and notarized by Apple.** It opens without security warnings; if anyone tampered with it, macOS wouldn't let it open.
-- **Scanned on VirusTotal.** [The report for the exact file you download](https://www.virustotal.com/gui/file/3df362d737da0c2f69d63689a4f206aa3bb8e0fe9e746971bc3ce2b6207ad65c).
+- **Scanned on VirusTotal.** [The report for the exact file you download](https://www.virustotal.com/gui/file/5f9a2ce85030b3c309b3f687b2fe7649d694434d01ad370f10c5484cfe64fe36).
 - **Nothing leaves your Mac.** No account, no analytics, no tracking. Folders it doesn't know are explained by Apple's AI on the Mac itself.
 - **The rules are public.** This catalog is exactly what the app considers safe to delete, and how it deletes it.
 - **It never deletes your stuff outright.** Only what recreates itself is deleted right away; your files are set aside for 7 days and can be restored.
@@ -63,7 +63,7 @@ The app isn't open source, so here's what you can check for yourself:
 
 ## Download
 
-[DiskSpace AI 1.1.2 for Mac](https://diskspaceai.com/download) · macOS 15 or later · Apple silicon and Intel. Launch offer: Pro is free until January 31, 2027. Install steps on [the download page](https://diskspaceai.com/beta).
+[DiskSpace AI 1.1.3 for Mac](https://diskspaceai.com/download) · macOS 15 or later · Apple silicon and Intel. Launch offer: Pro is free until January 31, 2027. Install steps on [the download page](https://diskspaceai.com/beta).
 
 Signed and notarized by Apple. Also with Homebrew:
 
