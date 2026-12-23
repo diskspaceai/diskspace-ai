@@ -310,6 +310,16 @@
     "guide": "https://diskspaceai.com/es/carpetas/sparkle-appcast-cache"
   },
   {
+    "id": "swiftpm-cache",
+    "name": "Caché de Swift Package Manager",
+    "path": "~/Library/Caches/org.swift.swiftpm",
+    "category": "Herramientas de desarrollo",
+    "verdict": "safe",
+    "what_it_is": "Copias de las dependencias de tus proyectos de Swift. Se vuelven a bajar al compilar.",
+    "how_to_free": "Vaciando el contenido de la carpeta (la carpeta se queda).",
+    "guide": "https://diskspaceai.com/es/carpetas/swiftpm-cache"
+  },
+  {
     "id": "apple-python-cache",
     "name": "Caché de Python de Apple",
     "path": "~/Library/Caches/com.apple.python",

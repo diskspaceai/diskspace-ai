@@ -2,6 +2,30 @@
 
 DiskSpace AI updates itself. Also at [diskspaceai.com/whats-new](https://diskspaceai.com/whats-new).
 
+## 1.1.0
+
+- New header: Cleanup, Applications, Photos and Explorer are now sections of the same window.
+- Cleanup history: what you cleaned, when, and how much space it took. It's in File → Cleanup History (⌘Y).
+- Applications now also shows the iPhone and iPad apps you have on your Mac, with their data, and you can uninstall them from there.
+- It recognizes two more things you can delete without risk: updates that some apps download and never remove, and the Swift Package Manager cache.
+- Help now answers questions about the price, refunds and how to undo.
+
+
+**Safer**
+
+
+- Your protected folders are now also respected when uninstalling apps, in Terminal, and from Claude, Codex and other agents. Before, they could be ignored in those cases.
+- If Docker, npm or another tool doesn't respond within 10 minutes, the cleanup continues without it and tells you.
+- Data from iPhone and iPad apps no longer appears as leftovers while you still have them installed.
+
+
+**Fixes**
+
+
+- The review now tells apart what's freed right away from what's set aside for 7 days.
+- Dates follow the app's language, and colored text is easier to read in light mode.
+- In Terminal, analyzing and dry runs are still free; cleaning is part of Pro, as in the app.
+
 ## 1.0.30
 
 - DiskSpace AI is no longer a beta. Pro stays free until January 31, 2027 as a launch offer, and during January the app will tell you how many days are left.

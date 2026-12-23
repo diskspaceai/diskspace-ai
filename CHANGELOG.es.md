@@ -2,6 +2,30 @@
 
 DiskSpace AI se actualiza sola. También en [diskspaceai.com/es/novedades](https://diskspaceai.com/es/novedades).
 
+## 1.1.0
+
+- Cabecera nueva: Limpieza, Aplicaciones, Fotos y Explorador son ahora secciones de la misma ventana.
+- Historial de limpiezas: qué limpiaste, cuándo y cuánto ocupaba. Está en Archivo → Historial de limpiezas (⌘Y).
+- Aplicaciones enseña también las apps de iPhone y iPad que tienes en el Mac, con sus datos, y puedes desinstalarlas desde ahí.
+- Reconoce dos cosas más que puedes borrar sin riesgo: las actualizaciones que algunas apps descargan y no borran, y la caché de Swift Package Manager.
+- La ayuda responde sobre el precio, la devolución y cómo deshacer.
+
+
+**Más seguro**
+
+
+- Tus carpetas protegidas se respetan también al desinstalar apps, en la Terminal y desde Claude, Codex y otros agentes. Antes, en esos casos, podían ignorarse.
+- Si Docker, npm u otra herramienta no responde en 10 minutos, la limpieza sigue sin ella y te lo dice.
+- Los datos de las apps de iPhone y iPad ya no aparecen como restos mientras las tengas instaladas.
+
+
+**Arreglos**
+
+
+- El repaso distingue lo que se libera ya de lo que se aparta 7 días.
+- Las fechas salen en el idioma de la app, y los textos de color se leen mejor en modo claro.
+- En la Terminal, analizar y simular sigue siendo gratis; limpiar forma parte de Pro, como en la app.
+
 ## 1.0.30
 
 - DiskSpace AI deja de ser una beta. Pro sigue siendo gratis hasta el 31 de enero de 2027 como oferta de lanzamiento, y la app te avisará durante enero de cuántos días quedan.

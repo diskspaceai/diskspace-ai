@@ -1,6 +1,6 @@
 # What every folder on your Mac is, and whether you can delete it
 
-The 73 folders and caches DiskSpace AI knows. **Recreates itself**: the tool that made it creates it again. **Review**: it may hold something of yours. **Your data**: don't delete it. Each one has its own page in the [web guide](https://diskspaceai.com/folders).
+The 74 folders and caches DiskSpace AI knows. **Recreates itself**: the tool that made it creates it again. **Review**: it may hold something of yours. **Your data**: don't delete it. Each one has its own page in the [web guide](https://diskspaceai.com/folders).
 
 Also as [JSON](folders.json), to use in your scripts. Missing one? [Open an issue](../../../issues/new/choose).
 
@@ -37,6 +37,7 @@ Also as [JSON](folders.json), to use in your scripts. Missing one? [Open an issu
 | [Prisma engines](https://diskspaceai.com/folders/prisma-engines)<br><sub>Prisma binaries. Downloaded again when you generate the client.</sub> | `~/.cache/prisma` | 🟢 Recreates itself | By emptying the folder's contents (the folder stays). |
 | [Android Studio cache](https://diskspaceai.com/folders/android-studio-cache)<br><sub>Android Studio indexes and caches. Recreated when you open it.</sub> | `~/Library/Caches/Google/AndroidStudio*` | 🟢 Recreates itself | By deleting it (to the Trash). |
 | [generate_appcast cache (Sparkle)](https://diskspaceai.com/folders/sparkle-appcast-cache)<br><sub>Copies that Sparkle's generate_appcast tool unpacks to sign updates. It creates them again next time.</sub> | `~/Library/Caches/Sparkle_generate_appcast` | 🟢 Recreates itself | By deleting it (to the Trash). |
+| [Swift Package Manager cache](https://diskspaceai.com/folders/swiftpm-cache)<br><sub>Copies of your Swift projects' dependencies. Downloaded again when you build.</sub> | `~/Library/Caches/org.swift.swiftpm` | 🟢 Recreates itself | By emptying the folder's contents (the folder stays). |
 | [Apple Python cache](https://diskspaceai.com/folders/apple-python-cache)<br><sub>.pyc files that Xcode's and macOS's Python compile to start faster. They're recreated automatically.</sub> | `~/Library/Caches/com.apple.python` | 🟢 Recreates itself | By deleting it (to the Trash). |
 | [iPhone simulators](https://diskspaceai.com/folders/ios-simulators)<br><sub>Each simulator keeps the apps and data from your tests. Xcode creates them again.</sub> | `~/Library/Developer/CoreSimulator/Devices` | 🟠 Review | Delete them one by one in DiskSpace AI or in Xcode → Devices and Simulators. |
 | [Xcode archives](https://diskspaceai.com/folders/xcode-archives)<br><sub>Released versions of your apps. Needed to read crash reports.</sub> | `~/Library/Developer/Xcode/Archives` | 🟠 Review | Delete old ones from Xcode → Organizer. |

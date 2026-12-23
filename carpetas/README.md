@@ -1,6 +1,6 @@
 # Qué es cada carpeta de tu Mac y si se puede borrar
 
-Las 73 carpetas y cachés que conoce DiskSpace AI. **Se regenera solo**: la herramienta que lo creó lo vuelve a crear. **Revisar**: puede guardar algo tuyo. **Tus datos**: no se borra. Cada una tiene su página en la [guía de la web](https://diskspaceai.com/es/carpetas).
+Las 74 carpetas y cachés que conoce DiskSpace AI. **Se regenera solo**: la herramienta que lo creó lo vuelve a crear. **Revisar**: puede guardar algo tuyo. **Tus datos**: no se borra. Cada una tiene su página en la [guía de la web](https://diskspaceai.com/es/carpetas).
 
 También en [JSON](carpetas.json), para usarlo en tus scripts. ¿Falta alguna? [Abre una incidencia](../../../issues/new/choose).
 
@@ -37,6 +37,7 @@ También en [JSON](carpetas.json), para usarlo en tus scripts. ¿Falta alguna? [
 | [Motores de Prisma](https://diskspaceai.com/es/carpetas/prisma-engines)<br><sub>Binarios de Prisma. Se descargan de nuevo al generar el cliente.</sub> | `~/.cache/prisma` | 🟢 Se regenera solo | Vaciando el contenido de la carpeta (la carpeta se queda). |
 | [Caché de Android Studio](https://diskspaceai.com/es/carpetas/android-studio-cache)<br><sub>Índices y cachés de Android Studio. Se regeneran al abrirlo.</sub> | `~/Library/Caches/Google/AndroidStudio*` | 🟢 Se regenera solo | Borrándola (a la papelera). |
 | [Caché de generate_appcast (Sparkle)](https://diskspaceai.com/es/carpetas/sparkle-appcast-cache)<br><sub>Copias que la herramienta generate_appcast de Sparkle descomprime para firmar actualizaciones. Las vuelve a crear la próxima vez.</sub> | `~/Library/Caches/Sparkle_generate_appcast` | 🟢 Se regenera solo | Borrándola (a la papelera). |
+| [Caché de Swift Package Manager](https://diskspaceai.com/es/carpetas/swiftpm-cache)<br><sub>Copias de las dependencias de tus proyectos de Swift. Se vuelven a bajar al compilar.</sub> | `~/Library/Caches/org.swift.swiftpm` | 🟢 Se regenera solo | Vaciando el contenido de la carpeta (la carpeta se queda). |
 | [Caché de Python de Apple](https://diskspaceai.com/es/carpetas/apple-python-cache)<br><sub>Archivos .pyc que el Python de Xcode y de macOS compila para arrancar más rápido. Se regeneran solos.</sub> | `~/Library/Caches/com.apple.python` | 🟢 Se regenera solo | Borrándola (a la papelera). |
 | [Simuladores de iPhone](https://diskspaceai.com/es/carpetas/ios-simulators)<br><sub>Cada simulador guarda las apps y datos de tus pruebas. Xcode los vuelve a crear.</sub> | `~/Library/Developer/CoreSimulator/Devices` | 🟠 Revisar | Bórralos uno a uno en DiskSpace AI o en Xcode → Devices and Simulators. |
 | [Archivos de Xcode](https://diskspaceai.com/es/carpetas/xcode-archives)<br><sub>Versiones publicadas de tus apps. Sirven para leer informes de fallos.</sub> | `~/Library/Developer/Xcode/Archives` | 🟠 Revisar | Borrar las antiguas desde Xcode → Organizer. |

@@ -3,7 +3,7 @@
 <p align="center"><b>Libera espacio en tu Mac sin miedo.</b><br>
 Te dice qué es cada carpeta y solo marca lo que se regenera solo. Tus archivos se apartan 7 días, por si te equivocas.</p>
 <p align="center">
-  <a href="https://diskspaceai.com/download"><img alt="Versión 1.0.30" src="https://img.shields.io/badge/versi%C3%B3n-1.0.30-0b8a5c"></a>
+  <a href="https://diskspaceai.com/download"><img alt="Versión 1.1.0" src="https://img.shields.io/badge/versi%C3%B3n-1.1.0-0b8a5c"></a>
   <img alt="macOS 15+" src="https://img.shields.io/badge/macOS-15%2B-1d1d1f?logo=apple">
   <img alt="Apple silicon e Intel" src="https://img.shields.io/badge/Apple%20silicon%20e%20Intel-universal-48484a">
   <a href="https://diskspaceai.com/es/beta"><img alt="Pro gratis" src="https://img.shields.io/badge/Pro-gratis%20hasta%20el%2031%20ene-1baf7a"></a>
@@ -35,7 +35,7 @@ Este repositorio es la **documentación pública** de DiskSpace AI: el catálogo
 
 <p align="center"><img src="assets/app-es.jpg" alt="Ventana de DiskSpace AI: mapa del disco por colores y lista de lo que se puede limpiar"></p>
 
-## Las 73 carpetas que llenan tu Mac, y si se pueden borrar
+## Las 74 carpetas que llenan tu Mac, y si se pueden borrar
 
 El catálogo que usa la app, abierto para cualquiera: qué es cada carpeta, quién la vuelve a crear y la orden correcta para liberarla. Una muestra:
 
@@ -48,14 +48,14 @@ El catálogo que usa la app, abierto para cualquiera: qué es cada carpeta, qui�
 | [Almacén de pnpm](https://diskspaceai.com/es/carpetas/pnpm-store)<br><sub>`~/Library/pnpm/store`</sub> | 🟢 Se regenera solo | Con el comando de la propia herramienta: `pnpm store prune` |
 | [Modelos de Hugging Face](https://diskspaceai.com/es/carpetas/huggingface)<br><sub>`~/.cache/huggingface`</sub> | 🟠 Revisar | huggingface-cli delete-cache (te deja elegir qué modelos borrar). |
 
-**[Ver las 73](carpetas/README.md)** · también en [JSON](carpetas/carpetas.json) para tus scripts.
+**[Ver las 74](carpetas/README.md)** · también en [JSON](carpetas/carpetas.json) para tus scripts.
 
 ## Por qué puedes fiarte
 
 La app no es de código abierto, así que esto es lo que puedes comprobar tú:
 
 - **Firmada y notarizada por Apple.** Se abre sin avisos de seguridad; si alguien la modificara, macOS no la dejaría abrir.
-- **Analizada en VirusTotal.** [El informe del archivo exacto que se descarga](https://www.virustotal.com/gui/file/c469a08e82fd8532e313653783829af590669c04c127e051417e6fec17d01890).
+- **Analizada en VirusTotal.** [El informe del archivo exacto que se descarga](https://www.virustotal.com/gui/file/457abb8ff5cb4d3773e740e38133dcdfc8591622e449ec4c31c913ae94c65b53).
 - **Nada sale de tu Mac.** Sin cuentas, sin analítica y sin seguimiento. Las carpetas que no conoce las explica la IA de Apple en el propio Mac.
 - **Las reglas están a la vista.** Este catálogo es exactamente lo que la app considera seguro borrar, y cómo lo borra.
 - **Nunca borra lo tuyo de golpe.** Solo se borra al momento lo que se regenera solo; tus archivos se apartan 7 días y se pueden recuperar.
@@ -63,7 +63,7 @@ La app no es de código abierto, así que esto es lo que puedes comprobar tú:
 
 ## Descargar
 
-[DiskSpace AI 1.0.30 para Mac](https://diskspaceai.com/download) · macOS 15 o posterior · Apple silicon e Intel. Oferta de lanzamiento: Pro gratis hasta el 31 de enero de 2027. Pasos de instalación en [la página de descarga](https://diskspaceai.com/es/beta).
+[DiskSpace AI 1.1.0 para Mac](https://diskspaceai.com/download) · macOS 15 o posterior · Apple silicon e Intel. Oferta de lanzamiento: Pro gratis hasta el 31 de enero de 2027. Pasos de instalación en [la página de descarga](https://diskspaceai.com/es/beta).
 
 Firmada y notarizada por Apple. También con Homebrew:
 

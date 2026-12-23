@@ -310,6 +310,16 @@
     "guide": "https://diskspaceai.com/folders/sparkle-appcast-cache"
   },
   {
+    "id": "swiftpm-cache",
+    "name": "Swift Package Manager cache",
+    "path": "~/Library/Caches/org.swift.swiftpm",
+    "category": "Developer tools",
+    "verdict": "safe",
+    "what_it_is": "Copies of your Swift projects' dependencies. Downloaded again when you build.",
+    "how_to_free": "By emptying the folder's contents (the folder stays).",
+    "guide": "https://diskspaceai.com/folders/swiftpm-cache"
+  },
+  {
     "id": "apple-python-cache",
     "name": "Apple Python cache",
     "path": "~/Library/Caches/com.apple.python",
