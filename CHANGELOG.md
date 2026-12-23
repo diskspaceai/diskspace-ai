@@ -2,6 +2,11 @@
 
 DiskSpace AI updates itself. Also at [diskspaceai.com/whats-new](https://diskspaceai.com/whats-new).
 
+## 1.1.4
+
+- When you uninstall an app and macOS protects some of its data, the history no longer counts it as a failure: it tells you what happened and takes you to grant access.
+- Data left behind by an app you uninstalled always shows up under “Leftovers from Deleted Apps”, even if it's small.
+
 ## 1.1.3
 
 - Select or deselect a whole group in the list with “All”, in its header. If you've searched for something, it only selects what was found.

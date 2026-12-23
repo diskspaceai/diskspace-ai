@@ -2,6 +2,11 @@
 
 DiskSpace AI se actualiza sola. También en [diskspaceai.com/es/novedades](https://diskspaceai.com/es/novedades).
 
+## 1.1.4
+
+- Al desinstalar una app, si macOS protege parte de sus datos, el historial ya no lo cuenta como un fallo: dice qué ha pasado y te lleva a dar el permiso.
+- Los datos que queden de una app que desinstalaste salen siempre en «Restos de apps desinstaladas», aunque ocupen poco.
+
 ## 1.1.3
 
 - Marca o desmarca un grupo entero de la lista con «Todo», en su cabecera. Si has buscado algo, solo marca lo encontrado.
