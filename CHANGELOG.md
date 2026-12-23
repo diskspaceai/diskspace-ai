@@ -2,6 +2,10 @@
 
 DiskSpace AI updates itself. Also at [diskspaceai.com/whats-new](https://diskspaceai.com/whats-new).
 
+## 1.1.2
+
+- Next to the logo, you can see whether you have Pro or the free version. Click it to see your license or activate one.
+
 ## 1.1.1
 
 - When you open the app, it tells you if there's a new version. Before, it only checked once a day, so it could take a while to find out.
