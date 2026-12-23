@@ -2,6 +2,11 @@
 
 DiskSpace AI se actualiza sola. También en [diskspaceai.com/es/novedades](https://diskspaceai.com/es/novedades).
 
+## 1.1.1
+
+- Al abrir la app, te avisa si hay una versión nueva. Antes solo lo miraba una vez al día y podías tardar en enterarte.
+- Si lo dejas para luego, queda un botón «Actualizar» en la cabecera.
+
 ## 1.1.0
 
 - Cabecera nueva: Limpieza, Aplicaciones, Fotos y Explorador son ahora secciones de la misma ventana.
